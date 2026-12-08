@@ -167,7 +167,7 @@ I am inquiring about this handcrafted product:
 ${product.selectedColor ? `• Finish / Colour: ${product.selectedColor}\n` : ''}• Dimensions / Size: ${product.size || 'Standard Size'}
 • Primary Material: ${product.material}
 
-Please share the wholesale / manufacturing rate breakdown, MOQ, and delivery timeline. Thank you!`;
+Please share the product availability, final pricing, customization options, and delivery timeline. Thank you!`;
 
     window.open(`https://wa.me/91${line}?text=${encodeURIComponent(text)}`, '_blank');
   };
@@ -201,14 +201,16 @@ Please share the wholesale / manufacturing rate breakdown, MOQ, and delivery tim
 
     const totalUnits = inquiryItems.reduce((acc, curr) => acc + curr.quantity, 0);
 
-    const text =
+  const text =
 `Namaste The Fusion Craft! 🙏
-I would like to request an official wholesale quotation for the following ${inquiryItems.length} handcrafted models (${totalUnits} total units):
+
+I am interested in the following handcrafted products:
 
 ${itemsSummary}
 
 • Store Reference: Sarvaria Market, Vishwas Nagar, Shahdara, Delhi-110032
-Please send your wholesale price breakdown, packaging options, and dispatch timeline. Thank you!`;
+
+Please confirm product availability and share any relevant details regarding pricing, customization options, and delivery. Thank you!`;
 
     window.open(`https://wa.me/91${line}?text=${encodeURIComponent(text)}`, '_blank');
   };
