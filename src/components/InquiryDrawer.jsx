@@ -193,7 +193,7 @@ Estimated Base Total: ${totalEstimatedCost > 0 ? `₹${totalEstimatedCost.toLoca
               className="btn btn-wa-send-bulk"
             >
               <MessageCircle size={20} />
-              <span>Send Bulk Inquiry on WhatsApp</span>
+              <span>Send Inquiry on WhatsApp</span>
             </button>
 
             <div className="drawer-sub-actions">
